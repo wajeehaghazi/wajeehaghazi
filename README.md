@@ -24,55 +24,59 @@
 
 <div align="center">
 
-###  LLM & AI Systems Expertise
+### 🧠 LLM & AI Systems Expertise
 
 | Domain | Specialization |
 |:---|:---|
-|  **Large Language Models** | Fine-tuning · Prompt Engineering · Alignment · Inference Optimization |
-|  **RAG Systems** | Vector Search · Reranking · Knowledge Retrieval · Semantic Pipelines |
-|  **Multi-Agent AI** | LangGraph · LangChain · Tool Use · Agent Orchestration |
-|  **Speech AI** | Speaker Diarization · ASR · Multilingual · Real-Time Processing |
-|  **Healthcare AI** | Clinical NLP · AI Reporting · Accessibility Tooling |
-|  **Computer Vision** | Object Detection · Surveillance Systems · Real-Time Analysis |
+| 🤖 **Large Language Models** | Fine-tuning · Prompt Engineering · Alignment · Inference Optimization |
+| 🔍 **RAG Systems** | Vector Search · Reranking · Knowledge Retrieval · Semantic Pipelines |
+| 🕸️ **Multi-Agent AI** | LangGraph · LangChain · Tool Use · Agent Orchestration |
+| 🎙️ **Speech AI** | Speaker Diarization · ASR · Multilingual · Real-Time Processing |
+| 🏥 **Healthcare AI** | Clinical NLP · AI Reporting · Accessibility Tooling |
+| 👁️ **Computer Vision** | Object Detection · Surveillance Systems · Real-Time Analysis |
 
 </div>
 
 ---
 
+<div align="center">
+
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
 ## 🔬 Research Areas
 
-- Large Language Models (LLMs)
-- Multimodal AI Systems
-- Speech & Language Technologies
-- Retrieval-Augmented Generation
-- AI Agents & Multi-Agent Orchestration
-- Human-Centered AI Systems
+Large Language Models (LLMs)<br/>
+Multimodal AI Systems<br/>
+Speech & Language Technologies<br/>
+Retrieval-Augmented Generation<br/>
+AI Agents & Multi-Agent Orchestration<br/>
+Human-Centered AI Systems
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
 ## ⚙️ Engineering Focus
 
-- Scalable AI Backend Infrastructure
-- Distributed AI Systems
-- Real-Time Inference Pipelines
-- FastAPI · Redis · Celery Architectures
-- Production-Oriented AI Workflows
-- AI System Deployment & Optimization
+Scalable AI Backend Infrastructure<br/>
+Distributed AI Systems<br/>
+Real-Time Inference Pipelines<br/>
+FastAPI · Redis · Celery Architectures<br/>
+Production-Oriented AI Workflows<br/>
+AI System Deployment & Optimization
 
 </td>
 </tr>
 </table>
 
+</div>
+
 ---
 
-## 🛠 Technical Stack
-
 <div align="center">
+
+## 🛠 Technical Stack
 
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,docker,redis,react,linux,git,cpp,javascript&theme=dark"/>
 
@@ -95,25 +99,25 @@
 
 ---
 
-## 🏆 Recognition & Achievements
-
 <div align="center">
+
+## 🏆 Recognition & Achievements
 
 | Achievement | Description |
 |:---|:---|
-| Stanford Code in Place | Section Leader — teaching global learners |
-| Harvard CS50x Puzzle Day | International Puzzle Day Winner |
-| UC Berkeley CALICO 2025 | Global Rank #188 |
-| AI Engineering | Multilingual AI · Healthcare AI · Speech AI |
-| Research & Development | Real-world intelligent systems |
+| 🎓 Stanford Code in Place | Section Leader — teaching global learners |
+| 🏆 Harvard CS50x Puzzle Day | International Puzzle Day Winner |
+| ⭐ UC Berkeley CALICO 2025 | Global Rank #188 |
+| 🤖 AI Engineering | Multilingual AI · Healthcare AI · Speech AI |
+| 🔬 Research & Development | Real-world intelligent systems |
 
 </div>
 
 ---
 
-## 📊 GitHub Analytics
-
 <div align="center">
+
+## 📊 GitHub Analytics
 
 <img height="175em" src="https://github-readme-stats.vercel.app/api?username=wajeehaghazi&show_icons=true&theme=github_dark&hide_border=true&bg_color=0F1729&title_color=5B8AF0&icon_color=3D6BC4&text_color=94A3BE&count_private=true"/>
 <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wajeehaghazi&layout=compact&theme=github_dark&hide_border=true&bg_color=0F1729&title_color=5B8AF0&text_color=94A3BE"/>
@@ -125,16 +129,6 @@
 <div align="center">
 
 <img width="75%" src="https://github-readme-streak-stats.herokuapp.com?user=wajeehaghazi&theme=github-dark-blue&hide_border=true&background=0F1729&stroke=1A2847&ring=3D6BC4&fire=5B8AF0&currStreakLabel=7AA2E8"/>
-
-</div>
-
----
-
-## 🔍 Research Interests
-
-<div align="center">
-
-`Large Language Models` &nbsp;•&nbsp; `Speech AI` &nbsp;•&nbsp; `AI Infrastructure` &nbsp;•&nbsp; `Distributed Systems` &nbsp;•&nbsp; `Computer Vision` &nbsp;•&nbsp; `RAG Pipelines` &nbsp;•&nbsp; `Agentic AI`
 
 </div>
 
