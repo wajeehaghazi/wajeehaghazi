@@ -24,16 +24,16 @@
 
 <div align="center">
 
-### 🧠 LLM & AI Systems Expertise
+###  LLM & AI Systems Expertise
 
 | Domain | Specialization |
 |:---|:---|
-| 🤖 **Large Language Models** | Fine-tuning · Prompt Engineering · Alignment · Inference Optimization |
-| 🔍 **RAG Systems** | Vector Search · Reranking · Knowledge Retrieval · Semantic Pipelines |
-| 🕸️ **Multi-Agent AI** | LangGraph · LangChain · Tool Use · Agent Orchestration |
-| 🎙️ **Speech AI** | Speaker Diarization · ASR · Multilingual · Real-Time Processing |
-| 🏥 **Healthcare AI** | Clinical NLP · AI Reporting · Accessibility Tooling |
-| 👁️ **Computer Vision** | Object Detection · Surveillance Systems · Real-Time Analysis |
+|  **Large Language Models** | Fine-tuning · Prompt Engineering · Alignment · Inference Optimization |
+|  **RAG Systems** | Vector Search · Reranking · Knowledge Retrieval · Semantic Pipelines |
+|  **Multi-Agent AI** | LangGraph · LangChain · Tool Use · Agent Orchestration |
+|  **Speech AI** | Speaker Diarization · ASR · Multilingual · Real-Time Processing |
+|  **Healthcare AI** | Clinical NLP · AI Reporting · Accessibility Tooling |
+|  **Computer Vision** | Object Detection · Surveillance Systems · Real-Time Analysis |
 
 </div>
 
