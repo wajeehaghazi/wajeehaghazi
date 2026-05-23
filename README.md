@@ -101,11 +101,11 @@
 
 | Achievement | Description |
 |:---|:---|
-| 🎓 Stanford Code in Place | Section Leader — teaching global learners |
-| 🏆 Harvard CS50x Puzzle Day | International Puzzle Day Winner |
-| ⭐ UC Berkeley CALICO 2025 | Global Rank #188 |
-| 🤖 AI Engineering | Multilingual AI · Healthcare AI · Speech AI |
-| 🔬 Research & Development | Real-world intelligent systems |
+| Stanford Code in Place | Section Leader — teaching global learners |
+| Harvard CS50x Puzzle Day | International Puzzle Day Winner |
+| UC Berkeley CALICO 2025 | Global Rank #188 |
+| AI Engineering | Multilingual AI · Healthcare AI · Speech AI |
+| Research & Development | Real-world intelligent systems |
 
 </div>
 
